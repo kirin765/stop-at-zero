@@ -1,0 +1,25 @@
+{
+  "name": "stop-at-zero",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:ait": "npm run build && node node_modules/@apps-in-toss/web-framework/bin/ait.js build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@apps-in-toss/web-framework": "^3.0.3",
+    "@capacitor-community/admob": "^8.0.0",
+    "@capacitor/android": "^8.4.0",
+    "@capacitor/core": "^8.4.0",
+    "phaser": "^4.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.4.0",
+    "playwright": "^1.61.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.12"
+  }
+}

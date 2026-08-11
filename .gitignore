@@ -1,0 +1,15 @@
+.superpowers/
+node_modules/
+dist/
+*.local
+.claude/
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+android/app/release/
+android/keystore.properties
+*.jks
+asset-gen/
+*.playwright-mcp/
+.playwright-mcp/
