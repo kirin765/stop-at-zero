@@ -13,3 +13,4 @@ android/keystore.properties
 asset-gen/
 *.playwright-mcp/
 .playwright-mcp/
+android/app/src/main/assets/

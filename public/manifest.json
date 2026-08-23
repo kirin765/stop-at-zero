@@ -1,0 +1,9 @@
+{
+  "name": "숫자 멈추기 챌린지",
+  "short_name": "숫자 멈추기",
+  "start_url": ".",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#120a1f",
+  "theme_color": "#120a1f"
+}

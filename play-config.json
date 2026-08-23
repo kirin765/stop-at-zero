@@ -1,0 +1,39 @@
+{
+  "packageName": "com.kiwan.stopatzero",
+  "aab": "/Users/kiwankim/projects/games/stop-at-zero/android/app/build/outputs/bundle/release/app-release.aab",
+  "track": "production",
+  "releaseStatus": "draft",
+  "releaseNotes": {
+    "ko-KR": "최초 출시",
+    "en-US": "Initial release",
+    "ja-JP": "初回リリース"
+  },
+  "images": {
+    "icon": "/Users/kiwankim/projects/games/stop-at-zero/store-assets/out/icon-512.png",
+    "featureGraphic": "/Users/kiwankim/projects/games/stop-at-zero/store-assets/out/feature-1024x500.png",
+    "phoneScreenshots": [
+      "/Users/kiwankim/projects/games/stop-at-zero/store-assets/out/screen-1.png",
+      "/Users/kiwankim/projects/games/stop-at-zero/store-assets/out/screen-2.png",
+      "/Users/kiwankim/projects/games/stop-at-zero/store-assets/out/screen-3.png",
+      "/Users/kiwankim/projects/games/stop-at-zero/store-assets/out/screen-4.png"
+    ]
+  },
+  "graphicsLanguage": "ko-KR",
+  "listings": {
+    "ko-KR": {
+      "title": "숫자 멈추기: 슬롯 반응속도 게임",
+      "shortDescription": "목표 숫자에서 딱 멈춰라! 슬롯 릴처럼 돌아가는 숫자를 한 번의 탭으로 정지. 퍼펙트 콤보로 최고기록 도전!",
+      "fullDescription": "오락실 잭팟 슬롯이 손안에! 숫자 멈추기는 빠르게 돌아가는 숫자를 목표값에서 정확히 멈추는, 단 한 번의 탭으로 승부가 갈리는 초집중 반응속도 게임입니다.\n금빛 슬롯 릴 위에서 숫자가 0과 100 사이를 미친 듯이 오르내립니다. 화면 아래 목표 숫자가 떴다면 할 일은 하나 — 그 숫자에 딱 맞춰 화면을 탭하세요. 정확히 맞히면 초록빛 퍼펙트! 연출과 함께 콤보가 쌓이고, 빗나가면 그대로 게임 오버. 손가락 끝의 0.1초가 점수를 가릅니다.\n■ 이런 분께 추천\n· 짧고 굵게 즐기는 한 손 게임을 찾는 분\n· 반응속도·집중력·타이밍 감각에 자신 있는 분\n· 최고기록 경신의 쾌감에 중독되는 분\n· 지하철·엘리베이터·줄 서는 1분이 아까운 분\n■ 핵심 재미\n· 원탭 플레이 — 복잡한 조작 없음. 탭 한 번이 전부.\n· 점점 빨라지는 난이도 — 라운드가 오를수록 숫자가 더 빠르게, 더 거칠게 튑니다. 허용 오차도 점점 좁아져요.\n· 퍼펙트 콤보 — 정확히 0 오차로 멈추면 콤보 보너스가 최대 10배까지! 연속 퍼펙트로 점수를 폭발시키세요.\n· 잭팟 연출 — 색종이가 흩날리고 화면이 번쩍이는 오락실 감성의 보상 이펙트.\n· 신기록 도전 — 자체 최고기록을 저장. 어제의 나를 이겨보세요.\n· 부활 찬스 — 게임 오버 후 광고 시청으로 한 번 이어하기 가능.\n■ 플레이 방법\n1. 화면을 탭해 슬롯을 돌립니다.\n2. 아래에 뜬 목표 숫자를 확인하세요.\n3. 숫자가 목표값에 닿는 순간 다시 탭해 멈춥니다.\n4. 허용 오차 안에 멈추면 생존, 정확히 맞히면 퍼펙트 콤보!\n5. 라운드가 오를수록 빨라지는 숫자를 버텨 최고 점수를 노리세요.\n■ 한 판 1분, 그러나 하루 종일\n규칙은 단 한 줄인데 손은 멈추질 않습니다. \"한 번만 더\"가 계속되는 그 게임. 지금 바로 목표 숫자에서 멈춰보세요.\n* 인터넷 연결 없이도 플레이할 수 있습니다(광고 표시 제외).\n* 광고는 AdMob을 통해 제공됩니다."
+    },
+    "en-US": {
+      "title": "Stop at Zero: Slot Reflex",
+      "shortDescription": "Stop the spinning number on target! One tap, perfect combos, beat your best.",
+      "fullDescription": "The arcade jackpot in your pocket. Stop at Zero is a hyper-focused reflex game where a single tap decides everything — stop the spinning number exactly on the target.\nOn a golden slot reel, the number races up and down between 0 and 100. When a target number appears, do one thing: tap right when the number hits it. Nail it for a green PERFECT! burst and stacking combos. Miss it and it's game over. One-tenth of a second at your fingertip decides your score.\n▸ Why you'll love it\n· One-tap play — no clutter, just tap.\n· Ramping difficulty — numbers spin faster and rougher each round, and the tolerance keeps shrinking.\n· Perfect combos — a dead-on stop chains combo bonuses up to 10x.\n· Jackpot juice — confetti and screen flashes straight out of the arcade.\n· Beat your best — your high score is saved locally.\n· Revive chance — watch an ad to continue once after a game over.\nHow to play: Tap to spin → read the target → tap to stop the number on it → survive within tolerance, or land it perfectly for a combo. Survive ever-faster rounds and chase your best score.\nOne round takes a minute — but \"just one more\" never ends. Stop on the target now.\n* Playable offline (ads excluded). Ads served via AdMob."
+    },
+    "ja-JP": {
+      "title": "ストップ・アット・ゼロ：反射神経",
+      "shortDescription": "回り続ける数字を目標でピタッと停止！ワンタップ、パーフェクトコンボでベスト更新。",
+      "fullDescription": "ゲームセンターのジャックポットが手のひらに。ストップ・アット・ゼロは、回り続ける数字を目標の値でぴたりと止める、ワンタップで勝負が決まる超集中型の反射神経ゲームです。\n金色のスロットリールの上で、数字が0から100の間を激しく上下します。画面下に目標の数字が表示されたら、やることはひとつ。その数字に重なった瞬間に画面をタップ。ぴったり当てれば緑のパーフェクト！演出とともにコンボが伸び、外せばそのままゲームオーバー。指先の0.1秒がスコアを分けます。\n■ こんな方におすすめ\n・短時間でサッと遊べる片手ゲームを探している方\n・反射神経・集中力・タイミングに自信がある方\n・ハイスコア更新の快感がやみつきになる方\n・電車やエレベーター、待ち時間の1分が惜しい方\n■ おもしろさのポイント\n・ワンタップ操作 — 複雑な操作なし。タップひとつで完結。\n・どんどん加速する難易度 — ラウンドが進むほど数字は速く、荒くなり、許容誤差も狭まります。\n・パーフェクトコンボ — 誤差ゼロで止めればコンボボーナスが最大10倍に。\n・ジャックポット演出 — 紙吹雪が舞い、画面がきらめくゲームセンター仕込みのご褒美エフェクト。\n・ベスト更新 — 自己ベストを端末に保存。昨日の自分を超えろ。\n・コンティニュー — ゲームオーバー後、広告を見れば一度だけ復活できます。\n■ 遊び方\n1. 画面をタップしてスロットを回します。\n2. 下に出た目標の数字を確認します。\n3. 数字が目標に重なった瞬間、もう一度タップして止めます。\n4. 許容誤差内なら生存、ぴったりならパーフェクトコンボ！\n5. ラウンドごとに速くなる数字に耐え、ハイスコアを狙いましょう。\n■ 1プレイ1分、それでも一日中\nルールはたった一行。なのに手が止まらない。「あと一回だけ」が続くゲームです。今すぐ目標の数字でストップ。\n* インターネット接続なしでもプレイできます(広告表示を除く)。\n* 広告はAdMobを通じて配信されます。"
+    }
+  }
+}
